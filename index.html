@@ -20,13 +20,6 @@
    
    
    <div class="camera">
-      <div class="start-overlay">
-         <div class="start-title-block">
-            <img class="start-title-image pixel-art" src="./assets/title.png" alt="From Level Zero to AI Product Hero">
-            <div class="start-aiph pixel-art" aria-hidden="true"></div>
-         </div>
-         <p class="start-prompt">PRESS START</p>
-      </div>
       <div class="stars" aria-hidden="true">
          <span class="star"></span>
          <span class="star"></span>
@@ -56,6 +49,10 @@
             <div class="map-horizons-sweep"></div>
          </div>
          <div class="character" facing="down" walking="false">
+            <div class="shadow pixel-art"></div>
+            <div class="character_spritesheet pixel-art"></div>
+         </div>
+         <div class="npc character character--alt" facing="right" walking="true" aria-hidden="true">
             <div class="shadow pixel-art"></div>
             <div class="character_spritesheet pixel-art"></div>
          </div>
@@ -309,6 +306,7 @@
       </div>
       
       
+      <!-- HUD removed
       <div class="hud">
          <div class="hud-portrait pixel-art"></div>
          <div class="hud-info">
@@ -345,6 +343,7 @@
             </div>
          </div>
       </div>
+      -->
       <p class="game-message" hidden></p>
       <div class="victory-overlay" hidden>
          <div class="victory-panel">
